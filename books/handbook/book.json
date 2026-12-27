@@ -1,0 +1,43 @@
+{
+  "id": "handbook",
+  "title": "Library Handbook",
+  "subtitle": "How this place works",
+  "cover": "oat",
+  "emblem": "worm",
+  "kind": "guide",
+  "status": "active",
+  "started": "2026-12-27",
+  "updated": "2026-12-27",
+  "pages": [
+    {
+      "id": "how-it-works",
+      "title": "How the library works",
+      "file": "01-how-it-works.md"
+    },
+    {
+      "id": "lost-everything",
+      "title": "If you lose everything",
+      "file": "02-if-you-lose-everything.md"
+    },
+    {
+      "id": "rules",
+      "title": "The bookworm's rules",
+      "file": "03-the-bookworms-rules.md"
+    }
+  ],
+  "watch": {
+    "repos": [],
+    "artifacts": [],
+    "topics": []
+  },
+  "theme": {
+    "bg": "#2a2150",
+    "fg": "#f2e8d0",
+    "accent": "#8fe9d9",
+    "ink": "#3d2f7a",
+    "font": "Cinzel Decorative",
+    "weight": 700,
+    "heading_font": "Cinzel",
+    "size": 16
+  }
+}

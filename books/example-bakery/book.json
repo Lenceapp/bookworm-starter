@@ -1,0 +1,58 @@
+{
+  "id": "example-bakery",
+  "title": "Maple Street Bakery",
+  "subtitle": "Example book: a made-up website project",
+  "cover": "oat",
+  "emblem": "book",
+  "kind": "project",
+  "status": "active",
+  "started": "2026-11-02",
+  "updated": "2026-12-27",
+  "pages": [
+    {
+      "id": "summary",
+      "title": "Executive summary",
+      "file": "01-summary.md"
+    },
+    {
+      "id": "where-things-stand",
+      "title": "Where things stand",
+      "file": "02-where-things-stand.md"
+    },
+    {
+      "id": "recovery",
+      "title": "Recovery sheet",
+      "file": "03-recovery-sheet.md"
+    },
+    {
+      "id": "history",
+      "title": "History",
+      "file": "04-history.md"
+    },
+    {
+      "id": "sources",
+      "title": "Sources",
+      "file": "05-sources.md"
+    }
+  ],
+  "watch": {
+    "repos": [
+      "your-name/maple-street-bakery"
+    ],
+    "artifacts": [],
+    "topics": [
+      "Maple Street Bakery",
+      "bakery website"
+    ]
+  },
+  "theme": {
+    "bg": "#7a3b1d",
+    "fg": "#fbefdc",
+    "accent": "#f2b950",
+    "ink": "#7a3b1d",
+    "font": "Montserrat",
+    "weight": 800,
+    "case": "uppercase",
+    "fallback": "sans-serif"
+  }
+}

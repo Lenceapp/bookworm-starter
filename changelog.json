@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2026-12-27-welcome",
+    "at": "2026-12-27T00:00:00Z",
+    "book": null,
+    "kind": "update",
+    "text": "Welcome to your new library. Run the setup in Claude Code to point the bookworm at your own projects."
+  }
+]

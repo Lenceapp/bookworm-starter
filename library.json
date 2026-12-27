@@ -1,0 +1,10 @@
+{
+  "name": "Bookworm Library",
+  "owner_repo": "your-name/your-library",
+  "artifact_url": "",
+  "shelf": [
+    "example-bakery",
+    "handbook"
+  ],
+  "series": {}
+}

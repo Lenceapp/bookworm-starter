@@ -1,0 +1,13 @@
+[
+  {
+    "id": "example-proposal",
+    "kind": "new-book",
+    "title": "Example: your next project",
+    "why": "A sample suggestion, so you can see how the front desk works. Decline it to clear it.",
+    "sources": [
+      "Example only"
+    ],
+    "proposed": "2026-12-27",
+    "status": "open"
+  }
+]
