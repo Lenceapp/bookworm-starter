@@ -4,7 +4,7 @@
 
 Every project you work on gets its own book: what it is, where things stand, how to recover it if your laptop dies, and its full history. Each night a Claude agent, the bookworm, reads your GitHub repos and your Claude Code sessions, files what's new into the right book, and sends you a short summary. You read it all in a cozy online library in Claude, or in a single offline file that opens in any browser.
 
-A free template by [On The Web](https://ontheweb.lence.app).
+Made by CEJ · [On The Web](https://ontheweb.lence.app). Free to use.
 
 ## What you get
 
